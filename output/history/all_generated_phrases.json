@@ -23498,7 +23498,28 @@
       "transliteration": "Krupā karīne sānjē pān̄ch pachī mane fon karo.",
       "category": "Time",
       "generated_at": "2026-11-28T11:36:57.442485"
+    },
+    {
+      "english": "I have one glass of water.",
+      "gujarati": "મારી પાસે પાણીનું એક ગ્લાસ છે.",
+      "transliteration": "Mari pase paninu ek glass chhe",
+      "category": "Numbers",
+      "generated_at": "2026-11-28T17:54:59.491464"
+    },
+    {
+      "english": "Give me two more plates, please.",
+      "gujarati": "મને કૃપા કરીને બે વધુ પ્લેટ આપો.",
+      "transliteration": "Mane krupa pamee be vadhu plate aapo",
+      "category": "Numbers",
+      "generated_at": "2026-11-28T17:54:59.491477"
+    },
+    {
+      "english": "We ordered three pizzas for dinner.",
+      "gujarati": "અમે ડિનર માટે ત્રણ પિઝા મંગાવ્યા.",
+      "transliteration": "Ame dinner mate tran pizza mangavya",
+      "category": "Numbers",
+      "generated_at": "2026-11-28T17:54:59.491479"
     }
   ],
-  "last_updated": "2026-11-28T11:36:57.442486"
+  "last_updated": "2026-11-28T17:54:59.491480"
 }
