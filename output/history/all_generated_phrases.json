@@ -23519,7 +23519,28 @@
       "transliteration": "Ame dinner mate tran pizza mangavya",
       "category": "Numbers",
       "generated_at": "2026-11-28T17:54:59.491479"
+    },
+    {
+      "english": "You’re improving, one sentence at a time.",
+      "gujarati": "તમે સુધરી રહ્યા છો, એક વાક્યે કરીને.",
+      "transliteration": "Tame sudhri rahya cho, ek vakye karine.",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T02:55:08.422551"
+    },
+    {
+      "english": "Say it softly, then say it clear.",
+      "gujarati": "તેને ધીમે બોલો, પછી સ્પષ્ટ બોલો.",
+      "transliteration": "Tene dheeme bolo, pachhi spasht bolo.",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T02:55:08.422562"
+    },
+    {
+      "english": "It’s okay to pause, then continue.",
+      "gujarati": "થોભવું ચાલે છે, પછી ચાલુ રાખો.",
+      "transliteration": "Thobhu chale chhe, pachi chalu rakho.",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T02:55:08.422564"
     }
   ],
-  "last_updated": "2026-11-28T17:54:59.491480"
+  "last_updated": "2026-11-29T02:55:08.422567"
 }
