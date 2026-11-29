@@ -23540,7 +23540,28 @@
       "transliteration": "Thobhu chale chhe, pachi chalu rakho.",
       "category": "Confidence",
       "generated_at": "2026-11-29T02:55:08.422564"
+    },
+    {
+      "english": "I’m allergic to peanuts, please.",
+      "gujarati": "મને શિંગદાણા થી એલર્જી છે, કૃપા કરીને.",
+      "transliteration": "Mane shingdana thi allergy chhe, kripya karine.",
+      "category": "Restaurant",
+      "generated_at": "2026-11-29T11:46:32.082025"
+    },
+    {
+      "english": "Do you have gluten-free options?",
+      "gujarati": "શું તમારી પાસે ગ્લૂટન-ફ્રી વિકલ્પો છે?",
+      "transliteration": "Shu tamari pase gluten-free vikalpo chhe?",
+      "category": "Restaurant",
+      "generated_at": "2026-11-29T11:46:32.082037"
+    },
+    {
+      "english": "Can I get extra chutney?",
+      "gujarati": "મને વધારાનું ચટણું મળશે?",
+      "transliteration": "Mane vadhara nu chatnu malshe?",
+      "category": "Restaurant",
+      "generated_at": "2026-11-29T11:46:32.082039"
     }
   ],
-  "last_updated": "2026-11-29T02:55:08.422567"
+  "last_updated": "2026-11-29T11:46:32.082041"
 }
