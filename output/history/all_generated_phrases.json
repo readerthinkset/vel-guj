@@ -23561,7 +23561,28 @@
       "transliteration": "Mane vadhara nu chatnu malshe?",
       "category": "Restaurant",
       "generated_at": "2026-11-29T11:46:32.082039"
+    },
+    {
+      "english": "I’m wearing a soft cotton kurta today.",
+      "gujarati": "હું આજે નરમ કપાસનો કુરતા પહેર્યો છું.",
+      "transliteration": "Hu aaje naram kapas no kurta paheryo chhu.",
+      "category": "Clothes",
+      "generated_at": "2026-11-29T18:27:27.745710"
+    },
+    {
+      "english": "Those dark jeans look really good on you.",
+      "gujarati": "એ જમણા જીન્સ તમને ખરેખર સરસ લાગે છે.",
+      "transliteration": "Ae jamaNa jeans tamne kharekhar saras laage chhe.",
+      "category": "Clothes",
+      "generated_at": "2026-11-29T18:27:27.745721"
+    },
+    {
+      "english": "Her silk saree shines beautifully in daylight.",
+      "gujarati": "તેણી રેશમી સાડી દિવસના પ્રકાશમાં સુંદર ચમકે છે.",
+      "transliteration": "TeeNi reshami saadi divas na prakash maa sundar chamke chhe.",
+      "category": "Clothes",
+      "generated_at": "2026-11-29T18:27:27.745723"
     }
   ],
-  "last_updated": "2026-11-29T11:46:32.082041"
+  "last_updated": "2026-11-29T18:27:27.745725"
 }
