@@ -23624,7 +23624,28 @@
       "transliteration": "Tena aangalaa tapake chhe, ane phon jaage chhe",
       "category": "Body Parts",
       "generated_at": "2026-11-30T13:21:13.243704"
+    },
+    {
+      "english": "Hi there, how are you doing today?",
+      "gujarati": "હાય, આજે તમે કેમ છો?",
+      "transliteration": "Hai, aaje tame kem cho?",
+      "category": "Greetings",
+      "generated_at": "2026-11-30T23:03:45.366209"
+    },
+    {
+      "english": "Namaste, hope you’re having a great day.",
+      "gujarati": "નમસ્તે, તમારો દિવસ સરસ જાય એવી આશા.",
+      "transliteration": "Namaste, tamaro divas saras jaay aevi aasha.",
+      "category": "Greetings",
+      "generated_at": "2026-11-30T23:03:45.366223"
+    },
+    {
+      "english": "Hello, it’s great to see you.",
+      "gujarati": "હેલો, તમને જોઈને ખૂબ આનંદ થયો.",
+      "transliteration": "Hello, tamne joie ne khub aanand thayo.",
+      "category": "Greetings",
+      "generated_at": "2026-11-30T23:03:45.366225"
     }
   ],
-  "last_updated": "2026-11-30T13:21:13.243705"
+  "last_updated": "2026-11-30T23:03:45.366227"
 }
