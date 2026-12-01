@@ -23645,7 +23645,28 @@
       "transliteration": "Hello, tamne joie ne khub aanand thayo.",
       "category": "Greetings",
       "generated_at": "2026-11-30T23:03:45.366225"
+    },
+    {
+      "english": "Where can I find a taxi?",
+      "gujarati": "મને ટેક્સી ક્યાંથી મળશે?",
+      "transliteration": "Mane taxi kyanthi malshe?",
+      "category": "Kindness",
+      "generated_at": "2026-12-01T10:31:19.475181"
+    },
+    {
+      "english": "Can you show me the way?",
+      "gujarati": "શું તમે મને રસ્તો બતાવી શકશો?",
+      "transliteration": "Shu tame mane rasto batavi shaksho?",
+      "category": "Kindness",
+      "generated_at": "2026-12-01T10:31:19.475193"
+    },
+    {
+      "english": "I want to visit the heritage site.",
+      "gujarati": "મારે ઐતિહાસિક સ્થળની મુલાકાત લેવી છે.",
+      "transliteration": "Mare aithihasik sthalni mulakat levi chhe.",
+      "category": "Kindness",
+      "generated_at": "2026-12-01T10:31:19.475195"
     }
   ],
-  "last_updated": "2026-11-30T23:03:45.366227"
+  "last_updated": "2026-12-01T10:31:19.475197"
 }
