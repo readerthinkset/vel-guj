@@ -23687,7 +23687,28 @@
       "transliteration": "Fakat aavta rahyo, e j saachi pragati chhe.",
       "category": "Perseverance",
       "generated_at": "2026-12-01T20:49:30.228210"
+    },
+    {
+      "english": "Go straight, and you’ll see the temple.",
+      "gujarati": "સીધા જ જાઓ, મંદિર દેખાશે.",
+      "transliteration": "Seedha ja jao, mandir dekhashe.",
+      "category": "Directions",
+      "generated_at": "2026-12-02T07:40:44.833645"
+    },
+    {
+      "english": "Take the next right, then calm down.",
+      "gujarati": "આગળ જમણી તરફ વાળો, પછી સીધા.",
+      "transliteration": "Aagad jamni taraf valo, pachi seedha.",
+      "category": "Directions",
+      "generated_at": "2026-12-02T07:40:44.833661"
+    },
+    {
+      "english": "Turn left at the gate, please.",
+      "gujarati": "કૃપા કરીને ફાટક પર ડાબે વળો.",
+      "transliteration": "Kripya faratak par dabe vado.",
+      "category": "Directions",
+      "generated_at": "2026-12-02T07:40:44.833663"
     }
   ],
-  "last_updated": "2026-12-01T20:49:30.228214"
+  "last_updated": "2026-12-02T07:40:44.833665"
 }
