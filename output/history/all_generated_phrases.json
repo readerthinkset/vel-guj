@@ -23708,7 +23708,28 @@
       "transliteration": "Kripya faratak par dabe vado.",
       "category": "Directions",
       "generated_at": "2026-12-02T07:40:44.833663"
+    },
+    {
+      "english": "Let’s try Gujarati sweets after dinner.",
+      "gujarati": "ચાલો, જમ્યા પછી ગુજરાતી મીઠાઈ ચાખીએ.",
+      "transliteration": "Chalo, jamyā pachī gujaratī mīṭāī chakhīe",
+      "category": "Culture",
+      "generated_at": "2026-12-02T17:20:15.027314"
+    },
+    {
+      "english": "The markets feel lively on weekends.",
+      "gujarati": "વિકએન્ડમાં બજાર બહુ જીવંત લાગે છે.",
+      "transliteration": "Weekendmāṁ bajār bahu jīvant lāge chhe",
+      "category": "Culture",
+      "generated_at": "2026-12-02T17:20:15.027330"
+    },
+    {
+      "english": "I love hearing Garba songs at night.",
+      "gujarati": "મને રાતે ગરબા ગીતો સાંભળવા ગમે છે.",
+      "transliteration": "Mane rāte garabā gītoṁ sāṇḍhalvā game chhe",
+      "category": "Culture",
+      "generated_at": "2026-12-02T17:20:15.027332"
     }
   ],
-  "last_updated": "2026-12-02T07:40:44.833665"
+  "last_updated": "2026-12-02T17:20:15.027334"
 }
