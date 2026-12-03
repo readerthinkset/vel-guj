@@ -23771,7 +23771,28 @@
       "transliteration": "Asha tamara dilma sthir rahe.",
       "category": "Hope",
       "generated_at": "2026-12-03T12:14:14.253524"
+    },
+    {
+      "english": "Please call an ambulance right now.",
+      "gujarati": "કૃપા કરીને હમણાં જ એમ્બ્યુલન્સ ફોન કરો.",
+      "transliteration": "Kripā karīne hamṇā ja ambulance phon karo.",
+      "category": "Emergency",
+      "generated_at": "2026-12-03T21:26:22.554788"
+    },
+    {
+      "english": "I’m having chest pain, please help.",
+      "gujarati": "મને છાતીમાં દુખાવો છે, કૃપા કરીને મદદ કરો.",
+      "transliteration": "Mane chātī mā dukhaavo chhe, kripā karīne madad karo.",
+      "category": "Emergency",
+      "generated_at": "2026-12-03T21:26:22.554802"
+    },
+    {
+      "english": "Call the police, someone’s breaking in.",
+      "gujarati": "પોલીસને ફોન કરો, કોઈ ઘરમાં ઘૂસી રહ્યું છે.",
+      "transliteration": "Polisne phon karo, koi ghar mā ghūsī rahyu chhe.",
+      "category": "Emergency",
+      "generated_at": "2026-12-03T21:26:22.554804"
     }
   ],
-  "last_updated": "2026-12-03T12:14:14.253526"
+  "last_updated": "2026-12-03T21:26:22.554806"
 }
