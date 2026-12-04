@@ -23792,7 +23792,28 @@
       "transliteration": "Polisne phon karo, koi ghar mā ghūsī rahyu chhe.",
       "category": "Emergency",
       "generated_at": "2026-12-03T21:26:22.554804"
+    },
+    {
+      "english": "Take a slow breath, then smile.",
+      "gujarati": "ધીમે શ્વાસ લો, પછી સ્મિત કરો.",
+      "transliteration": "Dheeme shvaas lo, pachi smile karo",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-04T10:59:17.506649"
+    },
+    {
+      "english": "Let your shoulders relax, right now.",
+      "gujarati": "હમણાં જ ખભા ઢીલા કરો.",
+      "transliteration": "Hamna ja khambha dhila karo",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-04T10:59:17.506664"
+    },
+    {
+      "english": "Widen your attention, without forcing.",
+      "gujarati": "ધકેલ્યા વગર ધ્યાન વિસ્તારો.",
+      "transliteration": "Dhakelya vagar dhyaan vistaaro",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-04T10:59:17.506665"
     }
   ],
-  "last_updated": "2026-12-03T21:26:22.554806"
+  "last_updated": "2026-12-04T10:59:17.506667"
 }
