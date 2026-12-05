@@ -23876,7 +23876,28 @@
       "transliteration": "Badhhi vaat o thay, dheeme dheeme.",
       "category": "Patience",
       "generated_at": "2026-12-05T11:44:38.158438"
+    },
+    {
+      "english": "I feel a little low today.",
+      "gujarati": "આજે મને થોડું ઉદાસ લાગે છે.",
+      "transliteration": "Aaje mane thodu udās laage chhe.",
+      "category": "Feelings",
+      "generated_at": "2026-12-05T18:35:19.931304"
+    },
+    {
+      "english": "I’m proud of how hard you worked.",
+      "gujarati": "તમે કેટલી મહેનત કરી, એ માટે મને ગર્વ છે.",
+      "transliteration": "Tame ketli mehnat kari, ae maate mane garv chhe.",
+      "category": "Feelings",
+      "generated_at": "2026-12-05T18:35:19.931322"
+    },
+    {
+      "english": "That sunset truly lifted my mood.",
+      "gujarati": "એ સૂર્યાસ્તે ખરેખર મારું મન ઊંચું કર્યું.",
+      "transliteration": "Ae suryāste kharekhār māru man unchu karyu.",
+      "category": "Feelings",
+      "generated_at": "2026-12-05T18:35:19.931324"
     }
   ],
-  "last_updated": "2026-12-05T11:44:38.158440"
+  "last_updated": "2026-12-05T18:35:19.931325"
 }
