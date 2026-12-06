@@ -23918,7 +23918,28 @@
       "transliteration": "Dhyaan rakho, ane agal vadhata raho.",
       "category": "Purpose",
       "generated_at": "2026-12-06T03:05:40.718670"
+    },
+    {
+      "english": "My mom, always keeps me grounded.",
+      "gujarati": "મારી મા, હંમેશા મને સ્થિર રાખે છે.",
+      "transliteration": "Maari maa, hammesha mane sthir raakhe chhe",
+      "category": "Family Terms",
+      "generated_at": "2026-12-06T11:42:10.042758"
+    },
+    {
+      "english": "My dad, teaches me with calm patience.",
+      "gujarati": "મારો પિતા, મને શાંત ધીરજથી શીખવે છે.",
+      "transliteration": "Maro pita, mane shaant dheeraj thi shikhave chhe",
+      "category": "Family Terms",
+      "generated_at": "2026-12-06T11:42:10.042770"
+    },
+    {
+      "english": "Our family dinners feel like a ritual.",
+      "gujarati": "અમારા ઘરના ભોજન જેવા રિવાજ લાગે છે.",
+      "transliteration": "Amara ghanna bhojan jeva rivaj laage chhe",
+      "category": "Family Terms",
+      "generated_at": "2026-12-06T11:42:10.042771"
     }
   ],
-  "last_updated": "2026-12-06T03:05:40.718672"
+  "last_updated": "2026-12-06T11:42:10.042773"
 }
