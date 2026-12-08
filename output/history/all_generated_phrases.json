@@ -24065,7 +24065,28 @@
       "transliteration": "Mane bhukh lagi chhe, aapde shu khaiye?",
       "category": "Common Expressions",
       "generated_at": "2026-12-08T14:11:55.996551"
+    },
+    {
+      "english": "It’s already late, hurry up.",
+      "gujarati": "હવે તો મોડું થઈ ગયું છે, જલ્દી કરો.",
+      "transliteration": "Havē to modu thai gayu chhe, jaldi karo.",
+      "category": "Time",
+      "generated_at": "2026-12-08T21:41:07.608591"
+    },
+    {
+      "english": "Set an alarm, wake up on time.",
+      "gujarati": "અલાર્મ સેટ કરો, સમયસર જાગો.",
+      "transliteration": "Alarm set karo, samay-sar jaago.",
+      "category": "Time",
+      "generated_at": "2026-12-08T21:41:07.608605"
+    },
+    {
+      "english": "Give yourself time to think.",
+      "gujarati": "વિચારવા માટે થોડો સમય આપો.",
+      "transliteration": "Vicharva māṭē thoḍō samay aapo.",
+      "category": "Time",
+      "generated_at": "2026-12-08T21:41:07.608606"
     }
   ],
-  "last_updated": "2026-12-08T14:11:55.996553"
+  "last_updated": "2026-12-08T21:41:07.608608"
 }
