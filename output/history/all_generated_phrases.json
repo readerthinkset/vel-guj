@@ -24233,7 +24233,28 @@
       "transliteration": "Aa ep zhapdathi load thaay chhe, sadbhagye.",
       "category": "Technology",
       "generated_at": "2026-12-11T11:34:11.372244"
+    },
+    {
+      "english": "Play that melody one more time.",
+      "gujarati": "એ મેલોડી ફરી એક વાર વગાડો.",
+      "transliteration": "E melody fari ek vaar vagado",
+      "category": "Music",
+      "generated_at": "2026-12-11T19:19:23.518586"
+    },
+    {
+      "english": "Can you teach me the chorus?",
+      "gujarati": "શું તમે મને કોરસ શીખવશો?",
+      "transliteration": "Shu tame mane chorus shikhvsho",
+      "category": "Music",
+      "generated_at": "2026-12-11T19:19:23.518598"
+    },
+    {
+      "english": "I like how the beat feels.",
+      "gujarati": "મને બીટ જેવો લાગેછે એ ગમે છે.",
+      "transliteration": "Mane beat jevo lage che ae game che",
+      "category": "Music",
+      "generated_at": "2026-12-11T19:19:23.518599"
     }
   ],
-  "last_updated": "2026-12-11T11:34:11.372246"
+  "last_updated": "2026-12-11T19:19:23.518601"
 }
