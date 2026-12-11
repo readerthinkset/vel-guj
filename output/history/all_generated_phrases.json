@@ -24212,7 +24212,28 @@
       "transliteration": "Shanka chhodo, have bolo.",
       "category": "Confidence",
       "generated_at": "2026-12-11T03:00:57.905609"
+    },
+    {
+      "english": "My phone unlocks, then I’m in.",
+      "gujarati": "મારું ફોન અનલોક થાય, પછી હું અંદર.",
+      "transliteration": "Maarum phon anlaok thaay, pachhi hu andar.",
+      "category": "Technology",
+      "generated_at": "2026-12-11T11:34:11.372229"
+    },
+    {
+      "english": "I back up photos, just in case.",
+      "gujarati": "હું ફોટા બેકઅપ કરું, જરૂર પડે તો.",
+      "transliteration": "Hu photo bakap karu, jarur pade to.",
+      "category": "Technology",
+      "generated_at": "2026-12-11T11:34:11.372243"
+    },
+    {
+      "english": "This app loads fast, thankfully.",
+      "gujarati": "આ એપ ઝડપથી લોડ થાય છે, સદભાગ્યે.",
+      "transliteration": "Aa ep zhapdathi load thaay chhe, sadbhagye.",
+      "category": "Technology",
+      "generated_at": "2026-12-11T11:34:11.372244"
     }
   ],
-  "last_updated": "2026-12-11T03:00:57.905611"
+  "last_updated": "2026-12-11T11:34:11.372246"
 }
