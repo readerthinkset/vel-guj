@@ -24506,7 +24506,28 @@
       "transliteration": "Chintā choḍo, chālta rahō.",
       "category": "Balance",
       "generated_at": "2026-12-15T22:54:43.000365"
+    },
+    {
+      "english": "What are today’s best prices?",
+      "gujarati": "આજના શ્રેષ્ઠ ભાવ શું છે?",
+      "transliteration": "Aajna shreshth bhaav shu chhe?",
+      "category": "Shopping",
+      "generated_at": "2026-12-16T04:38:30.480331"
+    },
+    {
+      "english": "Do you have something less expensive?",
+      "gujarati": "શું તમારી પાસે ઓછી કિંમતનું છે?",
+      "transliteration": "Shu tamari pase ochhi kimmatnu chhe?",
+      "category": "Shopping",
+      "generated_at": "2026-12-16T04:38:30.480347"
+    },
+    {
+      "english": "Can you show me similar items?",
+      "gujarati": "તમે મને સરખાં વસ્તુઓ બતાવશો?",
+      "transliteration": "Tame mane sarakhā vastuo batavso?",
+      "category": "Shopping",
+      "generated_at": "2026-12-16T04:38:30.480349"
     }
   ],
-  "last_updated": "2026-12-15T22:54:43.000367"
+  "last_updated": "2026-12-16T04:38:30.480351"
 }
