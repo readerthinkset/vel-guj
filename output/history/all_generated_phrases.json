@@ -24611,7 +24611,28 @@
       "transliteration": "Dheere chaalo, rasto khud batavshe.",
       "category": "Patience",
       "generated_at": "2026-12-17T02:07:52.628387"
+    },
+    {
+      "english": "A cool breeze moves through the street.",
+      "gujarati": "ઠંડી હવા રસ્તે ફરે છે.",
+      "transliteration": "Thandi hava raste phare chhe.",
+      "category": "Nature",
+      "generated_at": "2026-12-17T09:35:19.151549"
+    },
+    {
+      "english": "The sky clears after the rain.",
+      "gujarati": "વરસાદ પછી આકાશ સાફ થાય છે.",
+      "transliteration": "Varasad pachhi aakash saaf thay chhe.",
+      "category": "Nature",
+      "generated_at": "2026-12-17T09:35:19.151564"
+    },
+    {
+      "english": "Leaves rustle when I walk outside.",
+      "gujarati": "હું બહાર ચાલું ત્યારે પાંદડા ખખડે છે.",
+      "transliteration": "Hu bahar chaalu tyare paanḍda khaḵḵade chhe.",
+      "category": "Nature",
+      "generated_at": "2026-12-17T09:35:19.151566"
     }
   ],
-  "last_updated": "2026-12-17T02:07:52.628390"
+  "last_updated": "2026-12-17T09:35:19.151567"
 }
