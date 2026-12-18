@@ -24674,7 +24674,28 @@
       "transliteration": "Najikama dava dukaan chhe?",
       "category": "Travel",
       "generated_at": "2026-12-18T01:19:17.747315"
+    },
+    {
+      "english": "Thank you for being so kind today.",
+      "gujarati": "આજે તમારી ખૂબ જ દયાળુતા માટે આભાર.",
+      "transliteration": "Aaje tamari khub ja dayalutaa maate aabhar",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T09:24:14.971671"
+    },
+    {
+      "english": "I appreciate your help more than you know.",
+      "gujarati": "તમારી મદદનું હું બહુ મૂલ્ય કરું છું.",
+      "transliteration": "Tamari madadnu hu bahu muly karu chu",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T09:24:14.971682"
+    },
+    {
+      "english": "Thanks for listening, it really helped.",
+      "gujarati": "સાંભળવા બદલ આભાર, ખરેખર મદદ થઈ.",
+      "transliteration": "Saambhalva badal aabhar, kharekhar madad thai",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T09:24:14.971684"
     }
   ],
-  "last_updated": "2026-12-18T01:19:17.747317"
+  "last_updated": "2026-12-18T09:24:14.971687"
 }
