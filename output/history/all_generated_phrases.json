@@ -24695,7 +24695,28 @@
       "transliteration": "Saambhalva badal aabhar, kharekhar madad thai",
       "category": "Gratitude",
       "generated_at": "2026-12-18T09:24:14.971684"
+    },
+    {
+      "english": "A tiger stalks, then pounces fast.",
+      "gujarati": "વાઘ શિકાર માટે ખૂંટે છે, પછી તુરંત ઝંપલાવે છે.",
+      "transliteration": "Vagh shikaar mate khunte chhe, pachhi turant jhampalave chhe.",
+      "category": "Animals",
+      "generated_at": "2026-12-18T16:02:42.922015"
+    },
+    {
+      "english": "A zebra runs, stripes flashing quickly.",
+      "gujarati": "ઝેબ્રા દોડે છે, પટ્ટાઓ ઝડપથી ચમકે છે.",
+      "transliteration": "Zebra dode chhe, pattaao jaldi chamke chhe.",
+      "category": "Animals",
+      "generated_at": "2026-12-18T16:02:42.922030"
+    },
+    {
+      "english": "A deer steps softly through the grass.",
+      "gujarati": "હરણ ઘાસમાંથી ધીમેથી પગ મૂકે છે.",
+      "transliteration": "Haran ghas mathi dheemete pag muke chhe.",
+      "category": "Animals",
+      "generated_at": "2026-12-18T16:02:42.922031"
     }
   ],
-  "last_updated": "2026-12-18T09:24:14.971687"
+  "last_updated": "2026-12-18T16:02:42.922033"
 }
