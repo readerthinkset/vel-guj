@@ -24653,7 +24653,28 @@
       "transliteration": "Santulit bhojan karo, aakho divas saru lagse.",
       "category": "Health",
       "generated_at": "2026-12-17T16:13:45.713901"
+    },
+    {
+      "english": "How much are these tickets for today?",
+      "gujarati": "આજે આ ટિકિટ કેટલા છે?",
+      "transliteration": "Aje aa ticket ketla chhe?",
+      "category": "Travel",
+      "generated_at": "2026-12-18T01:19:17.747302"
+    },
+    {
+      "english": "Can you show me where to check in?",
+      "gujarati": "ચેક ઇન ક્યાં કરવું તે બતાવશો?",
+      "transliteration": "Check in kya karvu te batavsho?",
+      "category": "Travel",
+      "generated_at": "2026-12-18T01:19:17.747313"
+    },
+    {
+      "english": "Is there a pharmacy nearby, please?",
+      "gujarati": "નજીકમાં દવા દુકાન છે?",
+      "transliteration": "Najikama dava dukaan chhe?",
+      "category": "Travel",
+      "generated_at": "2026-12-18T01:19:17.747315"
     }
   ],
-  "last_updated": "2026-12-17T16:13:45.713903"
+  "last_updated": "2026-12-18T01:19:17.747317"
 }
