@@ -24737,7 +24737,28 @@
       "transliteration": "Mathu unchu rakho, majboot raho",
       "category": "Courage",
       "generated_at": "2026-12-19T01:05:22.404674"
+    },
+    {
+      "english": "Good morning, hope you’re doing well.",
+      "gujarati": "સુપ્રભાત, આશા છે તમે સારાં છો.",
+      "transliteration": "Suprabhat, aasha chhe tame saraa cho.",
+      "category": "Greetings",
+      "generated_at": "2026-12-19T09:02:32.219166"
+    },
+    {
+      "english": "Hello, it’s nice to talk with you.",
+      "gujarati": "નમસ્કાર, તમારી સાથે વાત કરીને સારું લાગે છે.",
+      "transliteration": "Namaskar, tamari sathe vaat karine saaru laage chhe.",
+      "category": "Greetings",
+      "generated_at": "2026-12-19T09:02:32.219181"
+    },
+    {
+      "english": "Hey, welcome. Please come in.",
+      "gujarati": "અરે, સ્વાગત છે. અંદર આવો.",
+      "transliteration": "Aare, swagata chhe. Andar aavo.",
+      "category": "Greetings",
+      "generated_at": "2026-12-19T09:02:32.219182"
     }
   ],
-  "last_updated": "2026-12-19T01:05:22.404676"
+  "last_updated": "2026-12-19T09:02:32.219184"
 }
