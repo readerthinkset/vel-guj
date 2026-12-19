@@ -24758,7 +24758,28 @@
       "transliteration": "Aare, swagata chhe. Andar aavo.",
       "category": "Greetings",
       "generated_at": "2026-12-19T09:02:32.219182"
+    },
+    {
+      "english": "It’s getting cloudy, looks like rain soon.",
+      "gujarati": "વાદળાં વધી રહ્યાં છે, લાગે છે વરસાદ આવશે.",
+      "transliteration": "Vaadalāṁ vadhi rahyā chhe, laage chhe varasād āvashe.",
+      "category": "Weather",
+      "generated_at": "2026-12-19T15:19:21.355525"
+    },
+    {
+      "english": "The morning fog is lifting slowly now.",
+      "gujarati": "સવારે ધુમ્મસ હવે ધીમે ધીમે છટકાઈ રહ્યું છે.",
+      "transliteration": "Sāvare dhummas have dheeme dheeme chhaṭakāī rahyuṁ chhe.",
+      "category": "Weather",
+      "generated_at": "2026-12-19T15:19:21.355544"
+    },
+    {
+      "english": "The sun is out, bring a breeze.",
+      "gujarati": "ધુપ બહાર છે, હળવો પવન પણ છે.",
+      "transliteration": "Dhup bahār chhe, haḷvo pavan pan chhe.",
+      "category": "Weather",
+      "generated_at": "2026-12-19T15:19:21.355546"
     }
   ],
-  "last_updated": "2026-12-19T09:02:32.219184"
+  "last_updated": "2026-12-19T15:19:21.355549"
 }
