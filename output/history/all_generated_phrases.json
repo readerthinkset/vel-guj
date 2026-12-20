@@ -24779,7 +24779,28 @@
       "transliteration": "Dhup bahār chhe, haḷvo pavan pan chhe.",
       "category": "Weather",
       "generated_at": "2026-12-19T15:19:21.355546"
+    },
+    {
+      "english": "I feel happy, hearing from you.",
+      "gujarati": "મને ખુશી થાય છે, તમને સાંભળીને.",
+      "transliteration": "Mane khushi thay chhe, tamne sambhaline.",
+      "category": "Feelings",
+      "generated_at": "2026-12-20T00:36:24.246832"
+    },
+    {
+      "english": "Right now, I feel nervous inside.",
+      "gujarati": "હમણાં મારા અંદર નર્વસ લાગે છે.",
+      "transliteration": "Hamna mara andar nervous lage chhe.",
+      "category": "Feelings",
+      "generated_at": "2026-12-20T00:36:24.246846"
+    },
+    {
+      "english": "I’m relieved, the problem is solved.",
+      "gujarati": "મને રાહત છે, સમસ્યા ઉકેલાઈ ગઈ.",
+      "transliteration": "Mane rahat chhe, samasya ukelai gai.",
+      "category": "Feelings",
+      "generated_at": "2026-12-20T00:36:24.246848"
     }
   ],
-  "last_updated": "2026-12-19T15:19:21.355549"
+  "last_updated": "2026-12-20T00:36:24.246850"
 }
