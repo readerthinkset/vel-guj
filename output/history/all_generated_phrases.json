@@ -24884,7 +24884,28 @@
       "transliteration": "Aaje eni vaaḷ saari rite baaṇḍhi chhe.",
       "category": "Body Parts",
       "generated_at": "2026-12-21T10:23:02.051389"
+    },
+    {
+      "english": "I feel grateful, and my day brightens.",
+      "gujarati": "મને આભારી લાગે છે, અને દિવસ ચમકે છે.",
+      "transliteration": "Mane aabhaari laage chhe, ane divas chamke chhe",
+      "category": "Happiness",
+      "generated_at": "2026-12-21T19:39:45.892945"
+    },
+    {
+      "english": "My worries soften, when I breathe slowly.",
+      "gujarati": "હું ધીમે શ્વાસ લઉં, તો ચિંતા નરમ પડે.",
+      "transliteration": "Hu dhime shvaas lau, to chinta naram pade",
+      "category": "Happiness",
+      "generated_at": "2026-12-21T19:39:45.892964"
+    },
+    {
+      "english": "A kind message makes me smile today.",
+      "gujarati": "એક દયાળુ સંદેશ મને આજે સ્મિત આપે છે.",
+      "transliteration": "Ek dayalu sandesh mane aaje smit aape chhe",
+      "category": "Happiness",
+      "generated_at": "2026-12-21T19:39:45.892966"
     }
   ],
-  "last_updated": "2026-12-21T10:23:02.051391"
+  "last_updated": "2026-12-21T19:39:45.892969"
 }
