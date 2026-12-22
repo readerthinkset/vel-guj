@@ -24926,7 +24926,28 @@
       "transliteration": "Mane aa aramdayak kapasan pent game chhe.",
       "category": "Clothes",
       "generated_at": "2026-12-22T03:09:08.575431"
+    },
+    {
+      "english": "You’ve got this, keep moving forward.",
+      "gujarati": "તમારે આ કરી શકો છો, આગળ વધતા રહો.",
+      "transliteration": "Tamaare aa kari shako cho, aagal vadhata raho",
+      "category": "Strength",
+      "generated_at": "2026-12-22T10:00:48.533033"
+    },
+    {
+      "english": "Even today, you’re stronger than before.",
+      "gujarati": "આજે પણ, તમે પહેલાં કરતાં વધારે મજબૂત છો.",
+      "transliteration": "Aaje pan, tame pahela karta vadhare majboot cho",
+      "category": "Strength",
+      "generated_at": "2026-12-22T10:00:48.533048"
+    },
+    {
+      "english": "Breathe, then face it with courage.",
+      "gujarati": "શ્વાસ લો, પછી હિંમતથી તેનો સામનો કરો.",
+      "transliteration": "Shvaas lo, pachhi himmat thi tena saamno karo",
+      "category": "Strength",
+      "generated_at": "2026-12-22T10:00:48.533050"
     }
   ],
-  "last_updated": "2026-12-22T03:09:08.575432"
+  "last_updated": "2026-12-22T10:00:48.533052"
 }
