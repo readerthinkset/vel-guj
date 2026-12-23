@@ -25010,7 +25010,28 @@
       "transliteration": "Aankho aaram karo, najar naram karo.",
       "category": "Mindfulness",
       "generated_at": "2026-12-23T09:48:47.064702"
+    },
+    {
+      "english": "I love eating khichdi with ghee.",
+      "gujarati": "મને ઘી સાથે ખીચડી ખાવાનું ગમે છે.",
+      "transliteration": "Mane ghi sathe khichdi khavanu game che",
+      "category": "Food",
+      "generated_at": "2026-12-23T17:01:24.830946"
+    },
+    {
+      "english": "This farsan is so crunchy, wow!",
+      "gujarati": "આ ફરસાન તો બહુ કરકરો છે, વાવ!",
+      "transliteration": "Aa farasan to bahu karakaro che, vaav",
+      "category": "Food",
+      "generated_at": "2026-12-23T17:01:24.830962"
+    },
+    {
+      "english": "Masala on your sandwich tastes amazing.",
+      "gujarati": "તમારા સેન્ડવિચ પરનો મસાલો બહુ સરસ લાગે છે.",
+      "transliteration": "Tamara sandwich parno masalo bahu saras lage che",
+      "category": "Food",
+      "generated_at": "2026-12-23T17:01:24.830965"
     }
   ],
-  "last_updated": "2026-12-23T09:48:47.064704"
+  "last_updated": "2026-12-23T17:01:24.830967"
 }
