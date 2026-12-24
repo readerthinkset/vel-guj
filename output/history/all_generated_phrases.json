@@ -25073,7 +25073,28 @@
       "transliteration": "Dar nahi, tamari mulyone agal rakho.",
       "category": "Purpose",
       "generated_at": "2026-12-24T10:08:52.341515"
+    },
+    {
+      "english": "Your kindness changes everything, today.",
+      "gujarati": "તમારી કરુણા આજે બધું બદલે છે.",
+      "transliteration": "Tamari karuna aaje badhu badle chhe.",
+      "category": "Kindness",
+      "generated_at": "2026-12-24T16:59:04.023457"
+    },
+    {
+      "english": "Take a moment, help someone.",
+      "gujarati": "એક પળ લો, કોઈને મદદ કરો.",
+      "transliteration": "Ek pal lo, koi ne madad karo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-24T16:59:04.023473"
+    },
+    {
+      "english": "I’m here, you’re not alone.",
+      "gujarati": "હું અહીં છું, તમે એકલા નથી.",
+      "transliteration": "Hu ahin chhu, tame aala nathi.",
+      "category": "Kindness",
+      "generated_at": "2026-12-24T16:59:04.023475"
     }
   ],
-  "last_updated": "2026-12-24T10:08:52.341517"
+  "last_updated": "2026-12-24T16:59:04.023477"
 }
