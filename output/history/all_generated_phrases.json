@@ -25115,7 +25115,28 @@
       "transliteration": "આ ચાની સુગંધ મીઠી લાગે, હું હસું.",
       "category": "Joy",
       "generated_at": "2026-12-25T02:16:01.609825"
+    },
+    {
+      "english": "Let me call my mom for help.",
+      "gujarati": "મને મદદ માટે મમ્મીને ફોન કરવો છે.",
+      "transliteration": "Mane madad mate mammine phone karvo chhe",
+      "category": "Family Terms",
+      "generated_at": "2026-12-25T10:11:00.371116"
+    },
+    {
+      "english": "Dad always checks the weather for us.",
+      "gujarati": "બાબા અમારા માટે હંમેશા હવામાન જુએ છે.",
+      "transliteration": "Baba amara mate hamesha havaman juve chhe",
+      "category": "Family Terms",
+      "generated_at": "2026-12-25T10:11:00.371130"
+    },
+    {
+      "english": "My brother shares snacks without asking.",
+      "gujarati": "મારો ભાઈ પૂછ્યા વગર નાસ્તા વહેંચે છે.",
+      "transliteration": "Maro bhai puchhya vagar nashta vheche chhe",
+      "category": "Family Terms",
+      "generated_at": "2026-12-25T10:11:00.371132"
     }
   ],
-  "last_updated": "2026-12-25T02:16:01.609827"
+  "last_updated": "2026-12-25T10:11:00.371134"
 }
