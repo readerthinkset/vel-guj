@@ -25136,7 +25136,28 @@
       "transliteration": "Maro bhai puchhya vagar nashta vheche chhe",
       "category": "Family Terms",
       "generated_at": "2026-12-25T10:11:00.371132"
+    },
+    {
+      "english": "Turn it up, I’m ready to jam.",
+      "gujarati": "વોલ્યુમ થોડું વધારો, હું જામ કરવા તૈયાર છું.",
+      "transliteration": "Volume thodu vadhaaro, hu jam karva taiyaar chhu.",
+      "category": "Music",
+      "generated_at": "2026-12-25T16:59:46.238198"
+    },
+    {
+      "english": "Which song is this, sounds new.",
+      "gujarati": "આ ક્યું ગીત છે, નવુ લાગે છે.",
+      "transliteration": "Aa ku gīt chhe, navu laage chhe.",
+      "category": "Music",
+      "generated_at": "2026-12-25T16:59:46.238213"
+    },
+    {
+      "english": "That beat feels great, keep going.",
+      "gujarati": "એ બિટ બહુ સરસ લાગે છે, ચાલુ રાખો.",
+      "transliteration": "E beat bahu saras laage chhe, chalu raakho.",
+      "category": "Music",
+      "generated_at": "2026-12-25T16:59:46.238215"
     }
   ],
-  "last_updated": "2026-12-25T10:11:00.371134"
+  "last_updated": "2026-12-25T16:59:46.238217"
 }
