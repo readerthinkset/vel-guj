@@ -25157,7 +25157,28 @@
       "transliteration": "E beat bahu saras laage chhe, chalu raakho.",
       "category": "Music",
       "generated_at": "2026-12-25T16:59:46.238215"
+    },
+    {
+      "english": "Is the dal served with rice?",
+      "gujarati": "દાળ સાથે ભાત મળે છે?",
+      "transliteration": "Dal saath bhaat made chhe?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-26T02:06:21.452869"
+    },
+    {
+      "english": "How spicy is the kadi?",
+      "gujarati": "કડીમાં મસાલો કેટલો તીખો છે?",
+      "transliteration": "Kadi ma masalo ketlo tikho chhe?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-26T02:06:21.452883"
+    },
+    {
+      "english": "Do you have fresh lemon soda?",
+      "gujarati": "તાજું લેમન સોડા મળે છે?",
+      "transliteration": "Taajun lemon soda made chhe?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-26T02:06:21.452885"
     }
   ],
-  "last_updated": "2026-12-25T16:59:46.238217"
+  "last_updated": "2026-12-26T02:06:21.452886"
 }
