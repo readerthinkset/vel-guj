@@ -25220,7 +25220,28 @@
       "transliteration": "Mane dariyani hava maara chhehera pār lāge che.",
       "category": "Nature",
       "generated_at": "2026-12-26T16:00:04.483858"
+    },
+    {
+      "english": "I can do this, one sentence.",
+      "gujarati": "હું કરી શકું છું, એક વાક્ય.",
+      "transliteration": "Huṁ kari śakuṁ chuṁ, ek vāky.",
+      "category": "Confidence",
+      "generated_at": "2026-12-27T01:18:20.157140"
+    },
+    {
+      "english": "Be confident, even when you pause.",
+      "gujarati": "વિશ્વાસ રાખો, ભલે તમે અટકો.",
+      "transliteration": "Viśvāsa rākho, bhale tame aṭko.",
+      "category": "Confidence",
+      "generated_at": "2026-12-27T01:18:20.157161"
+    },
+    {
+      "english": "Say it slowly, your meaning stays.",
+      "gujarati": "ધીમે કહો, તમારો અર્થ રહે છે.",
+      "transliteration": "Dhīme kaho, tamāro arth rahe chhe.",
+      "category": "Confidence",
+      "generated_at": "2026-12-27T01:18:20.157163"
     }
   ],
-  "last_updated": "2026-12-26T16:00:04.483859"
+  "last_updated": "2026-12-27T01:18:20.157165"
 }
