@@ -25304,7 +25304,28 @@
       "transliteration": "Meharāno māṭe trān khurśio joīe.",
       "category": "Numbers",
       "generated_at": "2026-12-28T02:28:18.476812"
+    },
+    {
+      "english": "What’s the best time to visit here?",
+      "gujarati": "અહીં આવવા માટે શ્રેષ્ઠ સમય કયો છે?",
+      "transliteration": "Ahīṁ āvavā māṭē śrēṣṭha samay kayo chē?",
+      "category": "Travel",
+      "generated_at": "2026-12-28T11:09:09.819641"
+    },
+    {
+      "english": "Is there a bus to downtown?",
+      "gujarati": "શું ડાઉન્ટાઉન સુધી બસ મળે છે?",
+      "transliteration": "Shu dāuntaoṁ sudhī bas malē chē?",
+      "category": "Travel",
+      "generated_at": "2026-12-28T11:09:09.819656"
+    },
+    {
+      "english": "Could you write this address for me?",
+      "gujarati": "શું તમે આ સરનામું મારા માટે લખી દો?",
+      "transliteration": "Shu tāmē ā saranāṁu māra māṭē lakhī dō?",
+      "category": "Travel",
+      "generated_at": "2026-12-28T11:09:09.819657"
     }
   ],
-  "last_updated": "2026-12-28T02:28:18.476815"
+  "last_updated": "2026-12-28T11:09:09.819659"
 }
