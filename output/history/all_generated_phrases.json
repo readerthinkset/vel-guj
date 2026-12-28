@@ -25283,7 +25283,28 @@
       "transliteration": "Huṁ mane gumāvyā vagar chhoḍi dauṁ chuṁ",
       "category": "Forgiveness",
       "generated_at": "2026-12-27T16:46:55.341394"
+    },
+    {
+      "english": "I have one bottle of water.",
+      "gujarati": "મારી પાસે એક બોટલ પાણી છે.",
+      "transliteration": "Mārī pāse ek bāṭal pāṇī chhe.",
+      "category": "Numbers",
+      "generated_at": "2026-12-28T02:28:18.476796"
+    },
+    {
+      "english": "Give me two cups of tea.",
+      "gujarati": "મને બે કપ ચા આપો.",
+      "transliteration": "Mane be kap chā āpo.",
+      "category": "Numbers",
+      "generated_at": "2026-12-28T02:28:18.476810"
+    },
+    {
+      "english": "We need three chairs for guests.",
+      "gujarati": "મહેરાનો માટે ત્રણ ખુરશીઓ જોઈએ.",
+      "transliteration": "Meharāno māṭe trān khurśio joīe.",
+      "category": "Numbers",
+      "generated_at": "2026-12-28T02:28:18.476812"
     }
   ],
-  "last_updated": "2026-12-27T16:46:55.341396"
+  "last_updated": "2026-12-28T02:28:18.476815"
 }
