@@ -25388,7 +25388,28 @@
       "transliteration": "Kaam karta pahela tamaarun man shaant karo.",
       "category": "Patience",
       "generated_at": "2026-12-29T10:43:59.197375"
+    },
+    {
+      "english": "What’s your name, please?",
+      "gujarati": "તમારું નામ શું છે, કૃપા કરીને?",
+      "transliteration": "Tamarun naam shu chhe, krupā karīne?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-29T17:40:33.221394"
+    },
+    {
+      "english": "How are things with you today?",
+      "gujarati": "આજે કેમ છો?",
+      "transliteration": "Aje kem chho?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-29T17:40:33.221410"
+    },
+    {
+      "english": "I’m just looking, thank you.",
+      "gujarati": "હું ફક્ત જોઈ રહ્યો છું, આભાર.",
+      "transliteration": "Hu fakta joi rahyo chu, aabhar.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-29T17:40:33.221411"
     }
   ],
-  "last_updated": "2026-12-29T10:43:59.197377"
+  "last_updated": "2026-12-29T17:40:33.221413"
 }
