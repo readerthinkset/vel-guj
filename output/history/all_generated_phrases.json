@@ -25535,7 +25535,28 @@
       "transliteration": "Prashnō puchhō, darroj vadhu tejapathi shīkō.",
       "category": "Growth",
       "generated_at": "2026-12-31T17:41:19.014156"
+    },
+    {
+      "english": "Go straight, then watch for the signal.",
+      "gujarati": "સીધા જાઓ, પછી સિગ્નલ જુઓ.",
+      "transliteration": "Seedha jao, pachhi signal joo",
+      "category": "Directions",
+      "generated_at": "2027-01-01T02:32:43.286233"
+    },
+    {
+      "english": "Turn right, and keep an eye on signs.",
+      "gujarati": "જમણે વાળો, અને નિશાનીઓ ધ્યાનથી જુઓ.",
+      "transliteration": "Jamṇe vālo, ane nishāniyo dhyānthi juo",
+      "category": "Directions",
+      "generated_at": "2027-01-01T02:32:43.286247"
+    },
+    {
+      "english": "Turn left, it’s just around the corner.",
+      "gujarati": "ડાબે વાળો, ખૂણે જ છે.",
+      "transliteration": "ḍābe vālo, khuṇe jā chhe",
+      "category": "Directions",
+      "generated_at": "2027-01-01T02:32:43.286248"
     }
   ],
-  "last_updated": "2026-12-31T17:41:19.014158"
+  "last_updated": "2027-01-01T02:32:43.286250"
 }
