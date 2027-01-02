@@ -25640,7 +25640,28 @@
       "transliteration": "Tamara kaam tamara iraada pramane rakho.",
       "category": "Purpose",
       "generated_at": "2027-01-02T10:08:57.390449"
+    },
+    {
+      "english": "Take a warm shower, feel lighter.",
+      "gujarati": "ગરમ શાવર લો, મન હળવું થાય.",
+      "transliteration": "Garam shower lo, man halvu thay",
+      "category": "Health",
+      "generated_at": "2027-01-02T16:45:22.254022"
+    },
+    {
+      "english": "Sit down, breathe slowly, relax.",
+      "gujarati": "બેસો, ધીમે શ્વાસ લો, શાંત થાઓ.",
+      "transliteration": "Beso, dheeme shvas lo, shant thao",
+      "category": "Health",
+      "generated_at": "2027-01-02T16:45:22.254037"
+    },
+    {
+      "english": "Keep your meals simple and steady.",
+      "gujarati": "તમારા ભોજન સરળ રાખો, નિયમિત રહો.",
+      "transliteration": "Tamara bhojan saral rakho, niyamit raho",
+      "category": "Health",
+      "generated_at": "2027-01-02T16:45:22.254038"
     }
   ],
-  "last_updated": "2027-01-02T10:08:57.390451"
+  "last_updated": "2027-01-02T16:45:22.254040"
 }
